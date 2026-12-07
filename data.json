@@ -10412,6 +10412,18 @@
             ]
           },
           {
+            "name": "Mitchell",
+            "shifts": [
+              null,
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              null,
+              null
+            ]
+          },
+          {
             "name": "Adam Nor",
             "shifts": [
               null,
@@ -10559,6 +10571,18 @@
           },
           {
             "name": "Sarang",
+            "shifts": [
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              null,
+              null
+            ]
+          },
+          {
+            "name": "Mitchell",
             "shifts": [
               "Morning Shift",
               "Morning Shift",
@@ -10728,6 +10752,18 @@
             ]
           },
           {
+            "name": "Mitchell",
+            "shifts": [
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              null,
+              null
+            ]
+          },
+          {
             "name": "Adam Nor",
             "shifts": [
               "Morning (7 MYT)",
@@ -10875,6 +10911,18 @@
           },
           {
             "name": "Sarang",
+            "shifts": [
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              null,
+              null
+            ]
+          },
+          {
+            "name": "Mitchell",
             "shifts": [
               "Morning Shift",
               "Morning Shift",
@@ -11044,6 +11092,18 @@
             ]
           },
           {
+            "name": "Mitchell",
+            "shifts": [
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              "Morning Shift",
+              null,
+              null,
+              null
+            ]
+          },
+          {
             "name": "Adam Nor",
             "shifts": [
               "Morning (7 MYT)",
@@ -11103,6 +11163,7 @@
       "Matthew",
       "Win",
       "Sarang",
+      "Mitchell",
       "Adam Nor",
       "Afnan",
       "Andrey",
