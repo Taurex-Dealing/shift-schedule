@@ -11350,7 +11350,7 @@
               null,
               null,
               null,
-              "Morning (7 MYT)",
+              null,
               null
             ]
           },
@@ -11363,7 +11363,7 @@
               null,
               null,
               null,
-              "Morning (7 MYT)"
+              null
             ]
           },
           {
@@ -12091,13 +12091,13 @@
     "weekend_shifts": [
       {
         "date": "02.01",
-        "night": "Adam Nor",
+        "night": "",
         "morning": "",
         "afternoon": ""
       },
       {
         "date": "03.01",
-        "night": "Afnan",
+        "night": "",
         "morning": "",
         "afternoon": ""
       },

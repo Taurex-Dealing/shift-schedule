@@ -11506,7 +11506,7 @@ var EMBEDDED_DATA = {
               null,
               null,
               null,
-              "Morning (7 MYT)",
+              null,
               null
             ]
           },
@@ -11519,7 +11519,7 @@ var EMBEDDED_DATA = {
               null,
               null,
               null,
-              "Morning (7 MYT)"
+              null
             ]
           },
           {
@@ -12247,13 +12247,13 @@ var EMBEDDED_DATA = {
     "weekend_shifts": [
       {
         "date": "02.01",
-        "night": "Adam Nor",
+        "night": "",
         "morning": "",
         "afternoon": ""
       },
       {
         "date": "03.01",
-        "night": "Afnan",
+        "night": "",
         "morning": "",
         "afternoon": ""
       },
@@ -12735,7 +12735,7 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') { clo
 setInterval(function() { loadData(); }, 30000);
 
 // Auto version check - reload page if a newer build is deployed
-var BUILD_TS = '1797907929';
+var BUILD_TS = '1797908792';
 (function() {
   if (window.location.search.indexOf('_cb=') > -1) return;
   fetch('v.txt?_=' + Date.now())

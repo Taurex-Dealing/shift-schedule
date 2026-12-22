@@ -44,6 +44,9 @@ WEEKS = [
 ]
 # Fri 1 Jan (New Year) is BLANK for everyone (Sean, 22 Dec 2026) -> 20 filled weekday cells, not 21.
 EXPECT_STAFF, EXPECT_WEEKEND, EXPECT_WEEKDAYS = 13, 10, 20
+# New Year weekend Sat 2 / Sun 3 Jan: everyone OFF (Sean, 22 Dec 2026). The two dates stay on the
+# Weekend Shifts tab as empty rows so they can still be filled from the site if plans change.
+NO_COVER = {"02.01", "03.01"}
 
 ROLE = {
     "Morning (7 MYT)": "night",
@@ -126,9 +129,12 @@ def validate(new):
     wk = len(new['weekend_shifts'])
     print(f"  weekend_shifts entries: {wk} (expect {EXPECT_WEEKEND}): {'PASS' if wk==EXPECT_WEEKEND else 'FAIL'}")
     ok &= wk == EXPECT_WEEKEND
-    nights = [e['date'] for e in new['weekend_shifts'] if not e['night']]
-    print(f"  every weekend day has a night (MYT) worker: {'PASS' if not nights else 'FAIL '+str(nights)}")
+    nights = [e['date'] for e in new['weekend_shifts'] if not e['night'] and e['date'] not in NO_COVER]
+    print(f"  every weekend day has a night (MYT) worker (bar {sorted(NO_COVER)}): {'PASS' if not nights else 'FAIL '+str(nights)}")
     ok &= not nights
+    worked = [e['date'] for e in new['weekend_shifts'] if e['date'] in NO_COVER and (e['night'] or e['morning'] or e['afternoon'])]
+    print(f"  New Year weekend off for everyone: {'PASS' if not worked else 'FAIL '+str(worked)}")
+    ok &= not worked
     print(f"  per-staff weekday cell coverage (Mon-Fri non-null, expect {EXPECT_WEEKDAYS}):")
     for s_name in new['staff_order']:
         cnt = 0
